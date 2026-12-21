@@ -1,0 +1,14 @@
+# 真实游戏库数据 / 收藏集快照 / 写入备份（隐私 + 机器相关）
+data/steam_library.csv
+data/metadata.json
+data/collections_snapshot.json
+data/category_plan.json
+data/final_plan.json
+data/genre_plan.json
+data/genre_report.txt
+data/unmatched.txt
+backup/
+
+# Python 缓存
+__pycache__/
+*.pyc

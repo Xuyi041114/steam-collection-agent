@@ -1,0 +1,65 @@
+{
+  "_说明": "类型分类规则。名称精确匹配优先，genres 兜底。一款游戏只进优先级最高的组。",
+  "_优先级": [
+    "工具软件",
+    "赛车竞速",
+    "Roguelike",
+    "剧情叙事",
+    "生存挑战",
+    "策略战棋",
+    "解谜烧脑",
+    "建造经营",
+    "射击竞技",
+    "动作ARPG",
+    "多人派对",
+    "休闲小品",
+    "其他"
+  ],
+  "_genres兜底": {
+    "策略": "策略战棋",
+    "模拟": "建造经营",
+    "角色扮演": "动作ARPG",
+    "动作": "动作ARPG",
+    "冒险": "剧情叙事",
+    "休闲": "休闲小品",
+    "独立": "休闲小品"
+  },
+  "工具软件": {
+    "name_any": ["Wallpaper Engine", "Hacknet", "Jackbox", "Blender", "ShareX", "OBS Studio", "Lossless Scaling", "SteamVR", "Pixel Studio", "Virtual Cottage", "虚拟桌宠", "OpenTTD"]
+  },
+  "赛车竞速": {
+    "genres_any": ["竞速"],
+    "name_any": ["WRC", "Isle of Man", "The Crew", "Train Simulator", "真实台球", "惯性漂移", "Initial Drift", "Car Mechanic", "Rock of Ages", "瞎闹猎车手", "Euro Truck", "American Truck", "Pool Nation"]
+  },
+  "Roguelike": {
+    "name_any": ["Dead Cells", "雨中冒险", "Tangledeep", "Moonlighter", "For The King", "为了吾王", "Shogun Showdown", "Caveblazes", "Vampire Survivors", "Rogue Legacy", "Enter the Gungeon", "Binding of Isaac", "Slay the Spire", "Noita", "Hades", "Paragnosia", "灵视寻轨", "纷乱深渊", "将军 对决", "恶魔轮盘", "Helltaker", "Dark and Darker", "越来越黑暗"]
+  },
+  "剧情叙事": {
+    "name_any": ["Witcher", "巫师", "Detroit", "底特律", "Heavy Rain", "暴雨", "Beyond: Two Souls", "超凡双生", "Edith Finch", "Death Stranding", "死亡搁浅", "Insomnia", "失眠", "Long Dream", "长梦", "Remothered", "Yangtze River", "山河旅探", "This War of Mine", "Middle-earth", "Sleeping Dogs", "Remember Me", "Dark Sector", "Sherlock", "Chinese Parents", "中国式家长", "The Lightbringer", "离火长明", "Captain Spirit", "古剑奇谭", "Sir Brante", "Life is Strange", "小小梦魇", "Little Nightmares", "Saints Row", "Red Dead", "Far Cry", "双人成行", "It Takes Two", "Journey", "Marie's Room", "Tails Noir", "Samsara Room", "Mitoza", "文字游戏", "第七号列车", "做个好梦", "独自在家", "At Home Alone", "先驱", "The Deed", "Towards The Pantheon", "Cube Escape", "Trikaya", "Puzzle Box Palace", "Behind the Frame"]
+  },
+  "生存挑战": {
+    "name_any": ["Forest", "森林", "Subnautica", "深海迷航", "Green Hell", "绿色地狱", "Kenshi", "SCUM", "人渣", "Breathedge", "呼吸边缘", "Palworld", "幻兽帕鲁", "Don't Starve", "饥荒", "Zomborg", "The Ascent", "上行战场", "No Man's Sky", "无人深空", "Dead In Bermuda", "Wild Terra", "荒野之地", "伊莫", "DayZ", "7 Days to Die", "Unturned", "Muck", "The Man Came Around"]
+  },
+  "策略战棋": {
+    "name_any": ["Civilization", "文明", "ENDLESS", "无尽帝国", "Men of War", "武装突袭", "Besiege", "围攻", "Fantasy General", "Field of Glory", "Battlestar Galactica", "Red Alert", "红色警戒", "汉匈决战", "DEPLOYMENT", "King is Watching", "王之凝视", "天使军团", "植物大战僵尸", "Plants vs", "X3: Terran", "Drawful", "Snake Eyes", "知只大冒险", "Ultimate Zombie Defense", "Yet Another Zombie Defense", "Age of Empires", "帝国时代", "Battle for Wesnoth", "KARDS", "随从大师", "World of Warships", "World of Tanks", "战意", "Totally Accurate", "Thunder Tier One", "Blackwake", "Operation: Harsh", "Splitgate", "Circle Empires", "Republic of Jungle"]
+  },
+  "解谜烧脑": {
+    "name_any": ["LIMBO", "INSIDE", "Gorogoa", "Gardens Between", "Last Campfire", "UNLOVED", "Paradox Soul", "Rubik", "Globesweeper", "扫雷", "Minesweeper", "Snake Eyes", "Deponia", "Grapple Dog", "狗钩", "Cubic Odyssey", "InnerSpace", "Islands of Insight", "Florence", "Tiny Glade", "南瓜先生", "知只大冒险", "Cakey", "Crime Scene Cleaner", "Terrors to Unveil", "Space Accident", "搬家", "Chained Together", "我们曾到此", "呆呆大乱斗", "这是谐音梗", "Bridge Constructor Portal", "桥梁工程师", "Up in the Air", "Caveman World", "Just Ignore Them", "Quaver", "Crystal Call", "Space Smack!", "Paint Chips", "Kibbi Keeper", "AGRYOS", "Legend of the Outlaw Mage", "One-armed cook", "Plasma", "Virtual Cottage"]
+  },
+  "建造经营": {
+    "name_any": ["Cities:", "Frostpunk", "冰汽时代", "Stardew", "Planet Zoo", "动物园之星", "shapez", "异形工厂", "Urbek", "城市规划大师", "Farmer Was Replaced", "编程农场", "Pharaoh", "Slime Rancher", "Scrap Mechanic", "Cat God", "猫神牧场", "Stronghold", "东方：平野孤鸿", "Thief Simulator", "渔力全开", "Garry's Mod", "Sir Brante", "猎人：荒野", "模拟老大爷", "Crowalt", "Intravenous", "Star Wars", "星球大战", "Bodycam", "Caveblazers", "SteamWorld Dig", "The Sims", "模拟人生", "Fallout Shelter", "OpenTTD", "Toy Tinker", "Muck", "Idle Champions", "Viridi"]
+  },
+  "射击竞技": {
+    "name_any": ["PUBG", "Apex", "永劫无间", "NARAKA", "Delta Force", "三角洲行动", "Marvel Rivals", "漫威争锋", "Mortal Kombat", "Street Fighter", "Halo", "Bodycam", "Titanfall", "PAYDAY", "007", "Killing Floor", "One Gun Guy", "前方高能", "WHAT THE PAK", "Team Fortress", "Dota 2", "Warframe", "星际战甲", "Black Desert", "黑色沙漠", "命运2", "Destiny 2", "崩坏3", "Chivalry 2", "火影忍者", "WolfTeam", "异形丛生", "Alien Swarm", "超级动物大逃杀", "Goose Goose", "Idol Showdown", "Ninja Kiwi", "Redmatch", "The Mean Greens", "Double Action", "DDNet", "12 is Better", "Hellblade"]
+  },
+  "动作ARPG": {
+    "name_any": ["Black Myth", "黑神话", "Crimson Desert", "红色沙漠", "Phantom Blade", "影之刃", "Where Winds Meet", "Monster Hunter", "怪物猎人", "Dragon's Dogma", "龙之信条", "Kingdom Come", "天国：拯救", "Shadow Warrior", "影子武士", "Styx", "Fury Unleashed", "ICEY", "重力回路", "Hellslave", "地狱仆从", "Bloody Spell", "嗜血印", "Devil May Cry", "鬼泣", "EVERSPACE", "Ori", "赛博朋克", "Cyberpunk", "古剑奇谭", "Avatar", "合金装备", "METAL GEAR", "007 初露锋芒", "异变金属", "Sector's Edge", "World Boss", "死寂", "Deathly Stillness", "OH MY GOD", "BROTHER", "Tex-Mechs", "Cyberdrome", "La Rana", "Jaded"]
+  },
+  "多人派对": {
+    "name_any": ["Overcooked", "Human Fall Flat", "PICO PARK", "Chained Together", "Biped", "100% Orange", "We Were Here", "Drawful", "Party Animals", "Moving Out", "Stikbold", "橡胶强盗", "Rubber Bandits", "前方高能", "Content Warning", "知只大冒险", "送小羊回家", "Home Sheep Home", "猛兽派对", "小动物餐吧", "Goose Goose", "超级动物大逃杀", "Killer Queen", "Rec Room", "One-armed cook", "Ink: Tournament", "Goofballs", "Virtual Cottage"]
+  },
+  "休闲小品": {
+    "name_any": ["Florence", "Tiny Glade", "Ballads", "Travellin Cats", "Journey of a Roach", "InnerSpace", "Short Life", "斜脑", "Mitoza", "Mouse Playhouse", "Dawn", "Up in the Air", "Quaver", "Caveman World", "Paint Chips", "FrostRunner", "Circuit Slinger", "满头大汗", "Toy Tinker", "Plasma", "Curse That Magic Cat", "Space Smack"]
+  },
+  "其他": {}
+}

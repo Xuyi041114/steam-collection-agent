@@ -1,0 +1,8 @@
+{
+  "steamid32": "填你的SteamID32",
+  "steamid64": "填你的SteamID64",
+  "steam_root": "C:\\Program Files (x86)\\Steam",
+  "collection_id_salt": "change-me-to-your-own-salt",
+  "steam_api_key": "",
+  "proxy": ""
+}
